@@ -1,6 +1,6 @@
 {% set provider = "oci" %}
 {% set goname = "github.com/oracle/terraform-provider-"+provider.lower() %}
-{% set version = "9.16.0" %}
+{% set version = "10.0.0" %}
 
 {% set name = goname.split('/')[-1] %}
 
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://{{ goname }}/archive/v{{ version }}.tar.gz
-  sha256: bfb67afefbaef9f9eab7965351d273620b00db9cda9aeb8f577b1d5d15832752
+  sha256: b76d1792c2ac0a2b1ca6d907e42c24b18dd8a39c6abda539e9a0677392a966a3
 
 build:
   number: 0
